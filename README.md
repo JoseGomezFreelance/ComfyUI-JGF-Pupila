@@ -11,11 +11,14 @@ lo incluye, no lo descarga ni enlaza a su descarga: lo pones tú.
 Necesita Python 3.10 o posterior y, en el entorno de tu ComfyUI, `insightface` y `onnxruntime`. No instala nada: si
 falta algo, el nodo lo dice.
 
-1. Descárgalo en la carpeta `custom_nodes` de ComfyUI:
+1. Instálalo de una de estas dos maneras. Con las dos a la vez, ComfyUI lo cargaría dos veces:
 
-   ```
-   git clone https://github.com/JoseGomezFreelance/ComfyUI-JGF-Pupila.git
-   ```
+   - **Con ComfyUI-Manager:** busca `Pupila`, pulsa «Install» y elige la versión con número, no `nightly`.
+   - **Con git,** en la carpeta `custom_nodes` de ComfyUI:
+
+     ```
+     git clone https://github.com/JoseGomezFreelance/ComfyUI-JGF-Pupila.git
+     ```
 
 2. Copia `det_10g.onnx` y `2d106det.onnx`, de tu `buffalo_l`, en `ComfyUI/models/insightface/models/buffalo_l/`.
 3. Reinicia ComfyUI y añade el nodo `Pupila`, que está en la categoría del mismo nombre.
